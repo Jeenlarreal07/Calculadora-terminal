@@ -29,18 +29,21 @@ while (continuar) {
         case '1': {
             const num1 = pedirNumero("Ingresa el primer número: ");
             const num2 = pedirNumero("Ingresa el segundo número: ");
+                                     //texto decorativo para el resultado de la suma
             console.log(`=> Resultado: ${num1} + ${num2} = ${num1 + num2}`);
             break;
         }
         case '2': {
             const num1 = pedirNumero("Ingresa el primer número: ");
             const num2 = pedirNumero("Ingresa el segundo número: ");
+                                     //texto decorativo para el resultado de la resta
             console.log(`=> Resultado: ${num1} - ${num2} = ${num1 - num2}`);
             break;
         }
         case '3': {
             const num1 = pedirNumero("Ingresa el primer número: ");
             const num2 = pedirNumero("Ingresa el segundo número: ");
+                                      //texto decorativo para el resultado de la multiplicación
             console.log(`=> Resultado: ${num1} * ${num2} = ${num1 * num2}`);
             break;
         }
@@ -49,7 +52,7 @@ while (continuar) {
             const num2 = pedirNumero("Ingresa el divisor: ");
             if (num2 === 0) {
                 console.log("Error: No se puede dividir entre cero.");
-            } else {
+            } else {                      //texto decorativo para el resultado de la división
                 console.log(`=> Resultado: ${num1} / ${num2} = ${num1 / num2}`);
             }
             break;
@@ -57,6 +60,7 @@ while (continuar) {
         case '5': {
             const base = pedirNumero("Ingresa la base: ");
             const exponente = pedirNumero("Ingresa el exponente: ");
+                                     //texto decorativo para el resultado de la potencia
             console.log(`=> Resultado: ${base}^${exponente} = ${Math.pow(base, exponente)}`);
             break;
         }
@@ -64,7 +68,7 @@ while (continuar) {
             const num = pedirNumero("Ingresa el número para calcular la raíz cuadrada: ");
             if (num < 0) {
                 console.log("Error: No se puede calcular la raíz cuadrada de un número negativo en el campo de los reales.");
-            } else {
+            } else {                     //texto decorativo para el resultado de la raíz cuadrada
                 console.log(`=> Resultado: √${num} = ${Math.sqrt(num)}`);
             }
             break;
@@ -72,12 +76,14 @@ while (continuar) {
         case '7': {
             const grados = pedirNumero("Ingresa el ángulo en grados: ");
             const radianes = grados * (Math.PI / 180); 
+                                     //texto decorativo para el resultado del seno
             console.log(`=> Resultado: Seno(${grados}°) = ${Math.sin(radianes).toFixed(4)}`);
             break;
         }
         case '8': {
             const grados = pedirNumero("Ingresa el ángulo en grados: ");
             const radianes = grados * (Math.PI / 180);
+                                        //texto decorativo para el resultado del coseno
             console.log(`=> Resultado: Coseno(${grados}°) = ${Math.cos(radianes).toFixed(4)}`);
             break;
         }
@@ -87,6 +93,7 @@ while (continuar) {
                 console.log("Error: La tangente no está definida para este ángulo.");
             } else {
                 const radianes = grados * (Math.PI / 180);
+                                            //texto decorativo para el resultado de la tangente
                 console.log(`=> Resultado: Tangente(${grados}°) = ${Math.tan(radianes).toFixed(4)}`);
             }
             break;
